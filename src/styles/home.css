@@ -1,0 +1,207 @@
+/* Home page: one section, hero first, then the introduction. The page background lives on body. */
+
+.home-section {
+  position: relative;
+  padding-block: clamp(1.5rem, 4vw, 2.5rem) 0.5rem;
+  color: whitesmoke;
+}
+
+/* Hero */
+.home-content {
+  padding-block: clamp(5rem, 10vw, 7rem) 2rem;
+  text-align: left;
+}
+
+.home-header {
+  padding-top: clamp(1rem, 4vw, 3rem);
+}
+
+.home-hero-image {
+  padding-bottom: 1rem;
+}
+
+.home-hero-image img {
+  max-height: min(60vw, 380px);
+  width: auto;
+  max-width: 100%;
+}
+
+/* One level 1 heading holds the three hero lines. */
+.home-title {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.heading,
+.heading-name {
+  display: block;
+  margin-bottom: 0.5rem;
+  padding-left: clamp(0rem, 3vw, 2.5rem);
+}
+
+.heading {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.heading-name {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+}
+
+.wave {
+  display: inline-block;
+  animation: wave-animation 2.1s infinite;
+  transform-origin: 70% 70%;
+}
+
+@keyframes wave-animation {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0deg);
+  }
+  10%,
+  30% {
+    transform: rotate(14deg);
+  }
+  20% {
+    transform: rotate(-8deg);
+  }
+  40% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+/* Typewriter */
+.typewriter-box {
+  padding: 1.5rem 0 1.5rem clamp(0rem, 3vw, 2.5rem);
+  min-height: 4.5rem;
+}
+
+.Typewriter__wrapper {
+  font-size: clamp(1.3rem, 3.5vw, 1.9rem);
+  color: #d08af0;
+  font-weight: 600;
+}
+
+.Typewriter__cursor {
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  color: #d08af0;
+}
+
+/* Introduction */
+.home-about-section {
+  padding-block: clamp(2rem, 6vw, 4rem) 0;
+  color: white;
+}
+
+.home-about-description {
+  text-align: left;
+}
+
+.home-about-title {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  text-align: center;
+}
+
+.home-about-body {
+  padding-top: 1.5rem;
+  font-size: clamp(1rem, 1.6vw, 1.1rem);
+  line-height: 1.7;
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.home-about-body p {
+  margin-bottom: 1rem;
+}
+
+.myAvtar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 1rem;
+}
+
+.myAvtar img {
+  max-width: 220px;
+}
+
+/* Social links */
+.home-about-social {
+  margin-top: clamp(3rem, 8vw, 5rem);
+  padding-top: 0;
+  padding-bottom: 0.5rem;
+  text-align: center;
+  color: white;
+}
+
+.home-about-social h2 {
+  font-size: clamp(1.4rem, 3.5vw, 1.8rem);
+}
+
+.home-about-social-links {
+  display: inline-flex;
+  gap: 1.5rem;
+  padding: 1rem 0 0;
+  margin: 0;
+  list-style: none;
+}
+
+.home-social-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  font-size: 1.6rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.home-social-icons:hover,
+.home-social-icons:focus-visible {
+  color: #4a00e0;
+  background: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(142, 45, 226, 0.6);
+}
+@media (max-width: 767px) {
+  .home-content {
+    text-align: center;
+  }
+
+  .heading,
+  .heading-name,
+  .typewriter-box {
+    padding-left: 0;
+  }
+
+  .home-hero-image img {
+    max-height: 240px;
+  }
+
+  .Typewriter__cursor {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-social-icons:hover,
+  .home-social-icons:focus-visible {
+    transform: none;
+  }
+
+  .wave {
+    animation: none;
+  }
+}

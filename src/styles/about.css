@@ -1,0 +1,131 @@
+/* About page. Section spacing and width come from base.css. */
+.about-intro-row {
+  justify-content: center;
+  align-items: center;
+  row-gap: var(--space-3);
+}
+
+.about-text-col {
+  padding-block: var(--space-2);
+}
+
+.about-img {
+  padding-block: var(--space-2);
+}
+
+.about-heading {
+  font-size: var(--fs-h2);
+  padding-bottom: var(--space-2);
+}
+
+.about-card {
+  border: 0;
+  background-color: transparent;
+  color: white;
+}
+
+.about-bio {
+  text-align: left;
+  font-size: var(--fs-body);
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.about-activities {
+  list-style: none;
+  text-align: left;
+  padding-left: 0;
+}
+
+.about-quote {
+  color: var(--text-muted);
+}
+
+.about-quote-author {
+  color: var(--text-muted);
+}
+
+.about-icon-row,
+.about-cert-row {
+  justify-content: center;
+  padding-bottom: var(--space-4);
+}
+
+/* Certificate cards: a gap when they stack, a title sized for a third-width card,
+   and the button on the bottom edge so the three cards line up. */
+.about-cert-row {
+  row-gap: var(--space-3);
+}
+
+.about-cert-row .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.about-cert-row .card-title {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.about-cert-row .project-card-actions {
+  margin-top: auto;
+}
+
+.about-calendar-row {
+  justify-content: center;
+  padding-bottom: var(--space-2);
+}
+
+.tech-icons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  margin: var(--space-2);
+  padding: var(--space-2);
+  opacity: 0.95;
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.tech-icons:hover {
+  transform: translateY(-4px);
+  border-color: rgba(197, 115, 230, 0.8);
+}
+
+.tech-icons svg {
+  font-size: 3.5rem;
+}
+
+.tech-name {
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-align: center;
+  color: white;
+}
+
+@media (max-width: 767px) {
+  .tech-icons {
+    margin: var(--space-1);
+    padding: var(--space-1);
+  }
+
+  .tech-icons svg {
+    font-size: 2.6rem;
+  }
+
+  .tech-name {
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-icons,
+  .tech-icons:hover {
+    transition: none;
+    transform: none;
+  }
+}

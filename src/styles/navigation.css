@@ -1,0 +1,130 @@
+/* Navigation bar (Annex C sections 4.2 and 8). */
+.navbar {
+  position: fixed;
+  padding: 0.5rem 2rem;
+  font-size: 1.05rem;
+  transition: all 0.3s ease-out 0s;
+  background-color: transparent;
+}
+.sticky {
+  position: fixed;
+  padding: 0.5rem 2rem;
+  font-size: 1.05rem;
+  background-color: #1b1a2ea9;
+  transition: all 0.3s ease-out 0s;
+  box-shadow: 0px 10px 10px 0px rgba(9, 5, 29, 0.171);
+  backdrop-filter: blur(15px);
+}
+.navbar-brand {
+  color: rgb(250, 250, 250);
+  display: flex;
+}
+.navbar-brand .brand-name {
+  color: #cd5ff8;
+  font-weight: 700;
+}
+.navbar-nav .nav-link {
+  color: white;
+  padding: 0.8rem 1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  font-weight: 400;
+  position: relative;
+}
+.navbar-nav .nav-item {
+  margin-left: 0.5rem;
+}
+.navbar-nav .nav-item .nav-link::after {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 0;
+  border-radius: 16px;
+  background: #c95bf5;
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  transition: all 0.3s ease-out 0s;
+}
+.navbar-nav .nav-item .nav-link:hover::after,
+.navbar-nav .nav-item .nav-link[aria-current="page"]::after {
+  width: 100%;
+}
+.navbar-toggler {
+  background-color: transparent;
+  border-color: transparent;
+}
+.navbar-toggler span {
+  display: block;
+  width: 27px;
+  height: 4px;
+  margin: 5px 0;
+  background-color: #be50f4;
+}
+.navbar-toggler[aria-expanded="true"] span:nth-child(1),
+.navbar-toggler[aria-expanded="true"] span:nth-child(3) {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  opacity: 0.9;
+  transition: transform 0.35s ease-in-out;
+}
+.navbar-toggler[aria-expanded="true"] span:nth-child(1) {
+  transform: rotate(135deg);
+}
+.navbar-toggler[aria-expanded="true"] span:nth-child(2) {
+  height: 12px;
+  visibility: hidden;
+}
+.navbar-toggler[aria-expanded="true"] span:nth-child(3) {
+  transform: rotate(-135deg);
+}
+.navbar-nav .nav-item.fork-btn {
+  padding-top: 10px;
+  font-size: 1.1em;
+}
+.fork-btn-inner {
+  line-height: 1.4em;
+  padding: 0.25rem 1.1rem;
+  background-color: #934cce5e;
+  text-align: center;
+}
+.fork-btn-inner:hover {
+  transform: translateY(-2px);
+  background-color: var(--fork-btn-hover-bg-color);
+  border-color: var(--fork-btn-hover-bg-color);
+}
+.navbar-nav .nav-item.fork-btn .fork-btn-inner::after {
+  display: none;
+}
+.fork-icon {
+  font-size: 1.2em;
+}
+.star-icon {
+  font-size: 1.1em;
+}
+@media (max-width: 767px) {
+  .navbar,
+  .sticky {
+    padding: 1rem 2rem;
+    font-size: 1.15rem;
+    background-color: #181a27;
+  }
+  .navbar-nav .nav-link {
+    padding: 0.7rem 1rem;
+  }
+  .navbar-nav .nav-item .nav-link::after {
+    display: none;
+  }
+  /* The bar is hidden in the stacked menu, so the open page gets a text underline instead. */
+  .navbar-nav .nav-item .nav-link[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: #c95bf5;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+  }
+}
+
+.nav-icon {
+  margin-bottom: 2px;
+}

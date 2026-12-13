@@ -1,0 +1,12 @@
+# Keep LF line endings on every machine. Prettier checks for LF, and Git on Windows
+# would otherwise check text files out with CRLF and fail the pre-commit hook.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Original artwork, stored byte for byte: the asset check compares their sizes.
+src/assets/avatar.svg -text
+src/assets/home-main.svg -text
+src/assets/pre.svg -text

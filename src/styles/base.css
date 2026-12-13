@@ -1,0 +1,170 @@
+/* Global rules (Annex C sections 2.2, 2.3, 3, 10). Loaded after Bootstrap, so order wins over specificity. */
+
+/* Bootstrap 5.3 alignment with the 5.1.3 values of Annex C section 2.4 (KD-3). */
+:root {
+  --bs-border-radius: 0.25rem;
+}
+
+.card {
+  --bs-card-border-color: rgba(0, 0, 0, 0.125);
+}
+
+body {
+  margin: 0;
+  font-family: "Raleway", serif;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: rgb(20 15 35);
+  background-image: var(--image-gradient), url("../assets/home-bg.jpg");
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Scrollbar (WebKit). */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2d1950;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(178, 121, 216, 0.959);
+  border-radius: 12px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(222, 130, 235, 0.911);
+  border-radius: 12px;
+}
+
+/* Primary button through the Bootstrap button variables (R13.4, R24.7). */
+.btn-primary {
+  --bs-btn-color: white;
+  --bs-btn-bg: var(--button-bg-color);
+  --bs-btn-border-color: var(--button-bg-color);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--button-hover-bg-color);
+  --bs-btn-hover-border-color: var(--button-hover-bg-color);
+  --bs-btn-active-color: white;
+  --bs-btn-active-bg: var(--button-bg-color);
+  --bs-btn-active-border-color: var(--button-bg-color);
+  --bs-btn-disabled-color: white;
+  --bs-btn-disabled-bg: var(--button-bg-color);
+  --bs-btn-disabled-border-color: var(--button-bg-color);
+}
+
+/* Accent_Style. The !important keeps the accent over Bootstrap text utilities (Annex C section 3). */
+.purple {
+  color: var(--imp-text-color) !important;
+}
+
+.main-name {
+  color: #cd5ff8;
+}
+
+/* Visible keyboard focus replaces the legacy removal of focus shadow and outline (R15.6, D14). */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.navbar-toggler:focus-visible {
+  outline: 2px solid #c770f0;
+  outline-offset: 2px;
+}
+
+/* Preloader overlay (R2.2). */
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+  background-color: #0c0513;
+  background-image: url("../assets/pre.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Application container and its scroll lock while the Preloader shows (R2.3, R2.4). */
+.app {
+  text-align: center;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Page layout: every page section clears the fixed navigation and shares one width, rhythm and card surface. */
+.about-section,
+.project-section,
+.resume-section {
+  position: relative;
+  padding-block: var(--nav-offset) var(--space-5);
+  color: white;
+}
+
+.home-section .container,
+.about-section .container,
+.project-section .container,
+.resume-section .container {
+  max-width: var(--content-max-width);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+p {
+  line-height: 1.7;
+}
+
+.project-card,
+.tech-icons {
+  background: var(--surface-bg);
+  border: var(--surface-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--surface-shadow);
+  backdrop-filter: blur(6px);
+}
+
+.btn {
+  border-radius: var(--radius-md);
+  padding: 0.55rem 1.25rem;
+  font-weight: 600;
+  transition:
+    transform var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+.app--loading {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Particle layer: fills the viewport behind the content (R10.6) */
+.particle-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}

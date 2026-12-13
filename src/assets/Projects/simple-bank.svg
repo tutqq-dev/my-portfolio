@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- BRIEF: project card cover for simple-bank. Dark purple site palette, accent #c770f0.
+       Motif: a money transfer between two accounts, for a simple bank service.
+       Repo name and stack line bottom-left. 1200x630. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241a3a" />
+      <stop offset="1" stop-color="#0c0513" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c770f0" />
+      <stop offset="1" stop-color="#8e2de2" />
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect width="1200" height="630" fill="url(#bg)" />
+    <circle cx="1080" cy="90" r="220" fill="#c770f0" opacity="0.07" />
+    <circle cx="140" cy="600" r="180" fill="#8e2de2" opacity="0.08" />
+  </g>
+  <g id="accounts" stroke="#c770f0" stroke-width="5">
+    <rect id="account-a" x="90" y="100" width="300" height="170" rx="18" fill="#1b1429" />
+    <rect id="account-b" x="810" y="100" width="300" height="170" rx="18" fill="#1b1429" />
+  </g>
+  <g id="transfer" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 160 H760" />
+    <path d="M720 125 L765 160 L720 195" />
+    <path d="M770 225 H440" opacity="0.55" />
+    <path d="M480 195 L435 225 L480 255" opacity="0.55" />
+  </g>
+  <g id="labels" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="240" y="160" font-size="30" fill="#e9d5ff">Account A</text>
+    <text x="240" y="225" font-size="44" font-weight="700" fill="#ffffff">- 100</text>
+    <text x="960" y="160" font-size="30" fill="#e9d5ff">Account B</text>
+    <text x="960" y="225" font-size="44" font-weight="700" fill="#ffffff">+ 100</text>
+  </g>
+  <g id="title" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="90" y="465" font-size="70" font-weight="700" fill="#ffffff">simple-bank</text>
+  </g>
+  <g id="stack" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <text x="92" y="535" font-size="36" fill="#c770f0">Go &#183; Backend Master Class</text>
+  </g>
+</svg>

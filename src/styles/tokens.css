@@ -1,0 +1,30 @@
+/* Theme_Tokens (R13.1, Annex C section 2.1). */
+:root {
+  --image-gradient: linear-gradient(
+    to bottom left,
+    rgba(17, 16, 16, 0.678),
+    rgba(12, 10, 22, 0.863)
+  );
+  --imp-text-color: #c770f0;
+  --button-bg-color: #623686;
+  --button-hover-bg-color: #6d20c5d7;
+  --fork-btn-hover-bg-color: #a24dd386;
+
+  /* Layout system: one spacing scale, one type scale, one surface style. */
+  --content-max-width: 1140px;
+  --nav-offset: 6rem;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --radius-md: 12px;
+  --surface-bg: rgba(255, 255, 255, 0.04);
+  --surface-border: 1px solid rgba(199, 112, 240, 0.25);
+  --surface-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --text-muted: #b9aecb;
+  --fs-h1: clamp(1.9rem, 4.5vw, 2.8rem);
+  --fs-h2: clamp(1.5rem, 3.5vw, 2.1rem);
+  --fs-body: clamp(1rem, 1.5vw, 1.08rem);
+  --transition-base: 0.25s ease;
+}

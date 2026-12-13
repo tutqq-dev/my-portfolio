@@ -1,0 +1,89 @@
+/* Resume page. Section spacing and width come from base.css. */
+
+.resume-download-row {
+  position: relative;
+  justify-content: center;
+}
+
+.resume-download-row .resume-download {
+  max-width: 250px;
+}
+
+.resume-preview-row {
+  padding-block: var(--space-4);
+  justify-content: center;
+}
+
+.resume-failure {
+  width: 100%;
+  margin-top: var(--space-1);
+  text-align: center;
+  color: #ff9aa2;
+}
+
+/* The resume reads as a paper page, like the PDF it produces. */
+.resume-markdown {
+  width: 100%;
+  max-width: 860px;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: #ffffff;
+  color: #1a1a1a;
+  border-radius: var(--radius-md);
+  box-shadow: var(--surface-shadow);
+  text-align: left;
+
+  /* Same family, weights and size steps as the PDF: Roboto 400 for text, 500 for bold,
+     and headings at 1.8, 1.15 and 1.05 times the text size. */
+  font-family: "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.resume-markdown h2,
+.resume-markdown h3,
+.resume-markdown h4 {
+  color: #111111;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.resume-markdown strong {
+  font-weight: 500;
+}
+
+.resume-markdown .resume-md-h1 {
+  font-size: 1.8em;
+  margin: 0 0 0.25rem;
+}
+
+.resume-markdown .resume-md-h2 {
+  font-size: 1.15em;
+  margin: 1.5rem 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #444444;
+}
+
+.resume-markdown .resume-md-h3 {
+  font-size: 1.05em;
+  margin: 1rem 0 0.15rem;
+}
+
+.resume-markdown p {
+  margin-bottom: 0.5rem;
+  line-height: inherit;
+}
+
+.resume-markdown ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.resume-markdown li {
+  margin-bottom: 0.3rem;
+}
+
+.resume-markdown a {
+  color: #1a5fb4;
+}

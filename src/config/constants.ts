@@ -1,0 +1,2 @@
+export const PRELOADER_DURATION_MS = 1200;
+export const NAVBAR_STICKY_OFFSET_PX = 20;
